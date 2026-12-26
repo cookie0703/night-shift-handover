@@ -1,7 +1,7 @@
 # Handover, <date and time>
 
 ## Read first
-- PROTOCOL.md, LIMITS.md, the end of PATROL.md, LOG.md from number <n>
+- PROTOCOL.md, LIMITS.md, the end of PATROL.md, LOG.md from number <n>. Not the archive.
 
 ## State now
 - Goal:
